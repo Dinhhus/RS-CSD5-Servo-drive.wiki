@@ -1,12 +1,13 @@
 I/O Cabble
 
 ![image](https://github.com/user-attachments/assets/c11c629f-7794-4e17-9bf6-1d83478a3f01)
+![image](https://github.com/user-attachments/assets/250baf5b-fb8c-40fc-b5ad-31564a399661)
 
 Origin:
 
-Đỏ sọc  - 49 - Pulse+ 24V
+Đỏ sọc  - 49 - Pulse+ 24V (Thay bằng 11 Pulse+ 5V)
 
-Đỏ - 25 - Sign+ 24V
+Đỏ - 25 - Sign+ 24V (Thay bằng 13 Sign+ 5V)
 
 Đen - 12 - Pulse-
 
