@@ -24,3 +24,18 @@ Vàng sọc - 41 - OUTPUT1+ (P_COM+)
 Lá - 45 - Faulse+
 
 Lá sọc - 4,5,46,42, - INPUT2 (P-OT),INPUT3(N-OT),FAULT -,OUTPUT1- (P_COM-)
+
+1. Chạy Thử
+
+Sọc đỏ vào X Pulse
+Đỏ vào X Dir
+
+Chạy lần đầu chỉ chạy về 1 hướng. Khả năng là chế độ 2 xung:
+
+![image](https://github.com/user-attachments/assets/8721c677-5a80-4459-b267-dfbb571657c3)
+
+![image](https://github.com/user-attachments/assets/e1a83df7-cc20-4fac-966d-1bc89b97b864)
+
+FT3.00 đang ở 0010 chuyển thành 0012 (Step - Dir Positive mode)
+
+
