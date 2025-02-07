@@ -9,13 +9,13 @@ I/O Cabble
 
 Origin:
 
-Đỏ sọc  - 49 - Pulse+ 24V (**Thay bằng 13 Sign+ 5V**)
+Đỏ sọc  - 49 - Pulse+ 24V (**Thay bằng 13 Sign+ 5V**) đỏ
 
-Đỏ - 25 - Sign+ 24V (**Thay bằng 11 Pulse + 5V**)
+Đỏ - 25 - Sign+ 24V (**Thay bằng 11 Pulse + 5V**) vàng
 
-Đen - 12 - Pulse-
+Đen - 12 - Pulse- vàng sọc
 
-Đen sọc - 14 - Sign-
+Đen sọc - 14 - Sign- đỏ sọc
 
 Nâu  - 1 - 24V or GND
 
