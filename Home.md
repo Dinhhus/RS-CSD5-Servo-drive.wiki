@@ -1,3 +1,7 @@
+Chạy servo abs. encoder thì disable batery Backup đi là hết báo lỗi:
+![image](https://github.com/user-attachments/assets/01783629-200a-47b2-87e7-17ef3930d673)
+
+
 I/O Cabble
 
 ![image](https://github.com/user-attachments/assets/c11c629f-7794-4e17-9bf6-1d83478a3f01)
