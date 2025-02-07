@@ -27,10 +27,10 @@ Lá sọc - 4,5,46,42, - INPUT2 (P-OT),INPUT3(N-OT),FAULT -,OUTPUT1- (P_COM-)
 
 1. Chạy Thử
 
-Sọc đỏ vào X Pulse
-Đỏ vào X Dir
+Sọc đỏ vào X Dir
+Đỏ vào X Pulse
 
-Chạy lần đầu chỉ chạy về 1 hướng. Khả năng là chế độ 2 xung:
+Chạy lần đầu chỉ chạy về 1 hướng. Khả năng là chế độ 2 xung, 
 
 ![image](https://github.com/user-attachments/assets/8721c677-5a80-4459-b267-dfbb571657c3)
 
@@ -44,3 +44,6 @@ Gear Ratio: Chú ý có 2 nhóm gear ratio có thể được chọn qua chân /
 
 Ý nghĩa của Gear ratio: Numerator là bánh răng truyền động (Num càng lớn quay cang nhanh), Denominator là bánh răng thụ động (De càng lớn quay càng chậm)
 
+Chế độ hiển thị monitor:
+
+![image](https://github.com/user-attachments/assets/780ab8e2-f635-4813-b5d6-a3a218e300a3)
