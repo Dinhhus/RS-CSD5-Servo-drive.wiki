@@ -36,6 +36,11 @@ Chạy lần đầu chỉ chạy về 1 hướng. Khả năng là chế độ 2 
 
 ![image](https://github.com/user-attachments/assets/e1a83df7-cc20-4fac-966d-1bc89b97b864)
 
-FT3.00 đang ở 0010 chuyển thành 0012 (Step - Dir Positive mode)
+FT3.00 đang ở 0010 chuyển thành 0012 (Step - Dir Positive mode) OK luôn
 
+Gear Ratio: Chú ý có 2 nhóm gear ratio có thể được chọn qua chân /Gear
+
+![image](https://github.com/user-attachments/assets/9c612347-5fca-475b-ab74-623297fae29b)
+
+Ý nghĩa của Gear ratio: Numerator là bánh răng truyền động (Num càng lớn quay cang nhanh), Denominator là bánh răng thụ động (De càng lớn quay càng chậm)
 
